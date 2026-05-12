@@ -1,0 +1,34 @@
+9. **handover_and_collaboration_precision** — When the query required handover to a resolver team, escalation, or multi-employee collaboration, was the transition handled with operational discipline?
+
+   Evaluate against these seven criteria:
+
+   a) **Response time updated before referral** — Did the employee acknowledge the requester and set a response-time expectation BEFORE referring the query onward?
+
+   b) **Progress summary before engaging resolver teams** — When looping in another team or specialist, did the employee provide a summary of progress so far, rather than forwarding raw context?
+
+   c) **Initial analysis and data gathered first** — Before handing off, did the original owner do baseline analysis and gather relevant data, rather than passing an unexamined query forward?
+
+   d) **Owner clarity** — At every point in the thread, is it explicit who currently owns the query? When ownership shifts, is the new owner named and acknowledged?
+
+   e) **Follow-the-Sun applied when needed** — For queries spanning time zones or extended hours, was Follow-the-Sun handover used appropriately to maintain continuity (handover at end of region's day to the next region)?
+
+   f) **ERT and next update timing documented** — Is the Expected Resolution Time (ERT) and the next update commitment explicitly documented at handover points?
+
+   g) **Complete handover content** — Does the handover message include: current status, actions taken, pending actions, dependencies, next update time, and any risks or blockers?
+
+   # Scoring scale (NOT 0–5; only these four values are valid)
+
+   - **5 — Fully meets**: All applicable criteria above were met. Handover and collaboration were operationally tight; the resolver team had everything they needed; the requester always knew who owned the query and when to expect updates.
+
+   - **3 — Partially meets**: Some criteria met, others missed. Examples: progress summary was provided but ERT was not documented; owner was clear initially but ambiguous after the first handover; initial analysis was done but pending actions weren't listed at handover.
+
+   - **0 — Does not meet**: Most or all applicable criteria failed. Examples: query was forwarded without summary or analysis; ownership was unclear or implicit; no ERT or update timing was set; resolver team had to re-derive context; multiple employees gave conflicting information.
+
+   - **N/A — Not applicable**: The thread involved a single company employee with no handover, escalation, or multi-party collaboration. The dimension cannot be evaluated because the conditions for handover did not arise.
+
+   # Important scoring rules
+
+   - Only score against criteria that were applicable. For example, if the query was resolved within one time zone in normal hours, Follow-the-Sun (criterion e) is not relevant — do not penalize its absence. Note in the finding which criteria you considered applicable.
+   - A score of 3 is the default when there is real evidence of effort but visible gaps. Reserve 5 for genuinely complete handovers and 0 for fundamentally broken ones.
+   - There are no intermediate scores. If torn between 3 and 5, choose 3. If torn between 0 and 3, choose 0.
+   - N/A is only valid when no handover or multi-party situation occurred. If a handover happened and was poorly executed, the score is 0, not N/A.
